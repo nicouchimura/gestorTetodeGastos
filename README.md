@@ -1,1 +1,2 @@
 # gestorTetodeGastos
+## Projeto Academico Paralelo
